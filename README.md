@@ -74,23 +74,22 @@ I enjoy working with **Java, Python, web technologies, databases, and cloud plat
 
 ## 💼 Featured Projects
 
-### 🛒 E-Commerce / Amazon Clone
+### 🎬 Streamflix – Movie Streaming Web Application
 
-A responsive e-commerce application inspired by modern online shopping platforms.
+**Technologies Used:**  
+`Java` `Spring Boot` `MySQL` `HTML` `CSS` `JavaScript` `OMDb API`
 
-**Focus:**
-`HTML` `CSS` `JavaScript` `React` `Database` `APIs`
+Engineered a movie streaming web application using Java Spring Boot, providing secure user authentication and an interactive movie discovery experience.
 
 **Key Features:**
+- Secure user authentication.
+- Advanced movie search functionality.
+- Dynamically rendered movie cards.
+- Integrated OMDb API for real-time movie titles, ratings, and descriptions.
+- Responsive user interface for multiple devices.
+- Seamless movie browsing experience.
 
-* Responsive user interface
-* Product browsing
-* Product details
-* Shopping cart
-* User interactions
-* Product reviews
-* Search and filtering
-* Transaction-oriented architecture
+**Project Demo:** [Streamflix Live Demo](https://puneesh120.github.io/StreamFlix/frontend/login.html)
 
 ---
 
@@ -111,20 +110,23 @@ A responsive weather application that retrieves weather information through an e
 
 ---
 
-### 🎬 Movie Search Application
+### 🍔 Feast N Fun – Online Food Delivery Application
 
-A movie discovery application using an external movie API.
+Developed a web-based food delivery application using **Python and Django**, allowing users to browse food menus, add items to their cart, and place food orders.
 
-**Technologies:**
-`React` `JavaScript` `OMDb API` `CSS`
+**Technologies Used:**
+- Python
+- Django
+- HTML
+- CSS
+- JavaScript
 
-**Features:**
-
-* Movie search
-* Movie information
-* API integration
-* Responsive interface
-* Dynamic content rendering
+**Key Features:**
+- Browse available food items and menus.
+- Add food items to the shopping cart.
+- Place food orders through the application.
+- Backend functionality to process user requests.
+- Database management to support the food ordering process.
 
 ---
 
